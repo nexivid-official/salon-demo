@@ -140,14 +140,6 @@
   "bundle": "assets-bundle/assets__chair__34.webp.b64"
  },
  {
-  "path": "assets/chair/35.webp",
-  "bundle": "assets-bundle/assets__chair__35.webp.b64"
- },
- {
-  "path": "assets/chair/36.webp",
-  "bundle": "assets-bundle/assets__chair__36.webp.b64"
- },
- {
   "path": "assets/clipper/00.webp",
   "bundle": "assets-bundle/assets__clipper__00.webp.b64"
  },
@@ -236,14 +228,6 @@
   "bundle": "assets-bundle/assets__clipper__21.webp.b64"
  },
  {
-  "path": "assets/clipper/22.webp",
-  "bundle": "assets-bundle/assets__clipper__22.webp.b64"
- },
- {
-  "path": "assets/clipper/23.webp",
-  "bundle": "assets-bundle/assets__clipper__23.webp.b64"
- },
- {
   "path": "assets/comb/00.webp",
   "bundle": "assets-bundle/assets__comb__00.webp.b64"
  },
@@ -292,10 +276,6 @@
   "bundle": "assets-bundle/assets__comb__11.webp.b64"
  },
  {
-  "path": "assets/comb/12.webp",
-  "bundle": "assets-bundle/assets__comb__12.webp.b64"
- },
- {
   "path": "assets/dryer/00.webp",
   "bundle": "assets-bundle/assets__dryer__00.webp.b64"
  },
@@ -342,10 +322,6 @@
  {
   "path": "assets/dryer/11.webp",
   "bundle": "assets-bundle/assets__dryer__11.webp.b64"
- },
- {
-  "path": "assets/dryer/12.webp",
-  "bundle": "assets-bundle/assets__dryer__12.webp.b64"
  },
  {
   "path": "assets/manifest.json",
@@ -440,10 +416,6 @@
   "bundle": "assets-bundle/assets__razor__21.webp.b64"
  },
  {
-  "path": "assets/razor/22.webp",
-  "bundle": "assets-bundle/assets__razor__22.webp.b64"
- },
- {
   "path": "assets/scissors/00.webp",
   "bundle": "assets-bundle/assets__scissors__00.webp.b64"
  },
@@ -534,9 +506,5 @@
  {
   "path": "assets/scissors/22.webp",
   "bundle": "assets-bundle/assets__scissors__22.webp.b64"
- },
- {
-  "path": "assets/scissors/23.webp",
-  "bundle": "assets-bundle/assets__scissors__23.webp.b64"
  }
 ]
