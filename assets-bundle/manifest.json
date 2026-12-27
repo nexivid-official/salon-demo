@@ -1,0 +1,542 @@
+[
+ {
+  "path": "assets/chair/00.webp",
+  "bundle": "assets-bundle/assets__chair__00.webp.b64"
+ },
+ {
+  "path": "assets/chair/01.webp",
+  "bundle": "assets-bundle/assets__chair__01.webp.b64"
+ },
+ {
+  "path": "assets/chair/02.webp",
+  "bundle": "assets-bundle/assets__chair__02.webp.b64"
+ },
+ {
+  "path": "assets/chair/03.webp",
+  "bundle": "assets-bundle/assets__chair__03.webp.b64"
+ },
+ {
+  "path": "assets/chair/04.webp",
+  "bundle": "assets-bundle/assets__chair__04.webp.b64"
+ },
+ {
+  "path": "assets/chair/05.webp",
+  "bundle": "assets-bundle/assets__chair__05.webp.b64"
+ },
+ {
+  "path": "assets/chair/06.webp",
+  "bundle": "assets-bundle/assets__chair__06.webp.b64"
+ },
+ {
+  "path": "assets/chair/07.webp",
+  "bundle": "assets-bundle/assets__chair__07.webp.b64"
+ },
+ {
+  "path": "assets/chair/08.webp",
+  "bundle": "assets-bundle/assets__chair__08.webp.b64"
+ },
+ {
+  "path": "assets/chair/09.webp",
+  "bundle": "assets-bundle/assets__chair__09.webp.b64"
+ },
+ {
+  "path": "assets/chair/10.webp",
+  "bundle": "assets-bundle/assets__chair__10.webp.b64"
+ },
+ {
+  "path": "assets/chair/11.webp",
+  "bundle": "assets-bundle/assets__chair__11.webp.b64"
+ },
+ {
+  "path": "assets/chair/12.webp",
+  "bundle": "assets-bundle/assets__chair__12.webp.b64"
+ },
+ {
+  "path": "assets/chair/13.webp",
+  "bundle": "assets-bundle/assets__chair__13.webp.b64"
+ },
+ {
+  "path": "assets/chair/14.webp",
+  "bundle": "assets-bundle/assets__chair__14.webp.b64"
+ },
+ {
+  "path": "assets/chair/15.webp",
+  "bundle": "assets-bundle/assets__chair__15.webp.b64"
+ },
+ {
+  "path": "assets/chair/16.webp",
+  "bundle": "assets-bundle/assets__chair__16.webp.b64"
+ },
+ {
+  "path": "assets/chair/17.webp",
+  "bundle": "assets-bundle/assets__chair__17.webp.b64"
+ },
+ {
+  "path": "assets/chair/18.webp",
+  "bundle": "assets-bundle/assets__chair__18.webp.b64"
+ },
+ {
+  "path": "assets/chair/19.webp",
+  "bundle": "assets-bundle/assets__chair__19.webp.b64"
+ },
+ {
+  "path": "assets/chair/20.webp",
+  "bundle": "assets-bundle/assets__chair__20.webp.b64"
+ },
+ {
+  "path": "assets/chair/21.webp",
+  "bundle": "assets-bundle/assets__chair__21.webp.b64"
+ },
+ {
+  "path": "assets/chair/22.webp",
+  "bundle": "assets-bundle/assets__chair__22.webp.b64"
+ },
+ {
+  "path": "assets/chair/23.webp",
+  "bundle": "assets-bundle/assets__chair__23.webp.b64"
+ },
+ {
+  "path": "assets/chair/24.webp",
+  "bundle": "assets-bundle/assets__chair__24.webp.b64"
+ },
+ {
+  "path": "assets/chair/25.webp",
+  "bundle": "assets-bundle/assets__chair__25.webp.b64"
+ },
+ {
+  "path": "assets/chair/26.webp",
+  "bundle": "assets-bundle/assets__chair__26.webp.b64"
+ },
+ {
+  "path": "assets/chair/27.webp",
+  "bundle": "assets-bundle/assets__chair__27.webp.b64"
+ },
+ {
+  "path": "assets/chair/28.webp",
+  "bundle": "assets-bundle/assets__chair__28.webp.b64"
+ },
+ {
+  "path": "assets/chair/29.webp",
+  "bundle": "assets-bundle/assets__chair__29.webp.b64"
+ },
+ {
+  "path": "assets/chair/30.webp",
+  "bundle": "assets-bundle/assets__chair__30.webp.b64"
+ },
+ {
+  "path": "assets/chair/31.webp",
+  "bundle": "assets-bundle/assets__chair__31.webp.b64"
+ },
+ {
+  "path": "assets/chair/32.webp",
+  "bundle": "assets-bundle/assets__chair__32.webp.b64"
+ },
+ {
+  "path": "assets/chair/33.webp",
+  "bundle": "assets-bundle/assets__chair__33.webp.b64"
+ },
+ {
+  "path": "assets/chair/34.webp",
+  "bundle": "assets-bundle/assets__chair__34.webp.b64"
+ },
+ {
+  "path": "assets/chair/35.webp",
+  "bundle": "assets-bundle/assets__chair__35.webp.b64"
+ },
+ {
+  "path": "assets/chair/36.webp",
+  "bundle": "assets-bundle/assets__chair__36.webp.b64"
+ },
+ {
+  "path": "assets/clipper/00.webp",
+  "bundle": "assets-bundle/assets__clipper__00.webp.b64"
+ },
+ {
+  "path": "assets/clipper/01.webp",
+  "bundle": "assets-bundle/assets__clipper__01.webp.b64"
+ },
+ {
+  "path": "assets/clipper/02.webp",
+  "bundle": "assets-bundle/assets__clipper__02.webp.b64"
+ },
+ {
+  "path": "assets/clipper/03.webp",
+  "bundle": "assets-bundle/assets__clipper__03.webp.b64"
+ },
+ {
+  "path": "assets/clipper/04.webp",
+  "bundle": "assets-bundle/assets__clipper__04.webp.b64"
+ },
+ {
+  "path": "assets/clipper/05.webp",
+  "bundle": "assets-bundle/assets__clipper__05.webp.b64"
+ },
+ {
+  "path": "assets/clipper/06.webp",
+  "bundle": "assets-bundle/assets__clipper__06.webp.b64"
+ },
+ {
+  "path": "assets/clipper/07.webp",
+  "bundle": "assets-bundle/assets__clipper__07.webp.b64"
+ },
+ {
+  "path": "assets/clipper/08.webp",
+  "bundle": "assets-bundle/assets__clipper__08.webp.b64"
+ },
+ {
+  "path": "assets/clipper/09.webp",
+  "bundle": "assets-bundle/assets__clipper__09.webp.b64"
+ },
+ {
+  "path": "assets/clipper/10.webp",
+  "bundle": "assets-bundle/assets__clipper__10.webp.b64"
+ },
+ {
+  "path": "assets/clipper/11.webp",
+  "bundle": "assets-bundle/assets__clipper__11.webp.b64"
+ },
+ {
+  "path": "assets/clipper/12.webp",
+  "bundle": "assets-bundle/assets__clipper__12.webp.b64"
+ },
+ {
+  "path": "assets/clipper/13.webp",
+  "bundle": "assets-bundle/assets__clipper__13.webp.b64"
+ },
+ {
+  "path": "assets/clipper/14.webp",
+  "bundle": "assets-bundle/assets__clipper__14.webp.b64"
+ },
+ {
+  "path": "assets/clipper/15.webp",
+  "bundle": "assets-bundle/assets__clipper__15.webp.b64"
+ },
+ {
+  "path": "assets/clipper/16.webp",
+  "bundle": "assets-bundle/assets__clipper__16.webp.b64"
+ },
+ {
+  "path": "assets/clipper/17.webp",
+  "bundle": "assets-bundle/assets__clipper__17.webp.b64"
+ },
+ {
+  "path": "assets/clipper/18.webp",
+  "bundle": "assets-bundle/assets__clipper__18.webp.b64"
+ },
+ {
+  "path": "assets/clipper/19.webp",
+  "bundle": "assets-bundle/assets__clipper__19.webp.b64"
+ },
+ {
+  "path": "assets/clipper/20.webp",
+  "bundle": "assets-bundle/assets__clipper__20.webp.b64"
+ },
+ {
+  "path": "assets/clipper/21.webp",
+  "bundle": "assets-bundle/assets__clipper__21.webp.b64"
+ },
+ {
+  "path": "assets/clipper/22.webp",
+  "bundle": "assets-bundle/assets__clipper__22.webp.b64"
+ },
+ {
+  "path": "assets/clipper/23.webp",
+  "bundle": "assets-bundle/assets__clipper__23.webp.b64"
+ },
+ {
+  "path": "assets/comb/00.webp",
+  "bundle": "assets-bundle/assets__comb__00.webp.b64"
+ },
+ {
+  "path": "assets/comb/01.webp",
+  "bundle": "assets-bundle/assets__comb__01.webp.b64"
+ },
+ {
+  "path": "assets/comb/02.webp",
+  "bundle": "assets-bundle/assets__comb__02.webp.b64"
+ },
+ {
+  "path": "assets/comb/03.webp",
+  "bundle": "assets-bundle/assets__comb__03.webp.b64"
+ },
+ {
+  "path": "assets/comb/04.webp",
+  "bundle": "assets-bundle/assets__comb__04.webp.b64"
+ },
+ {
+  "path": "assets/comb/05.webp",
+  "bundle": "assets-bundle/assets__comb__05.webp.b64"
+ },
+ {
+  "path": "assets/comb/06.webp",
+  "bundle": "assets-bundle/assets__comb__06.webp.b64"
+ },
+ {
+  "path": "assets/comb/07.webp",
+  "bundle": "assets-bundle/assets__comb__07.webp.b64"
+ },
+ {
+  "path": "assets/comb/08.webp",
+  "bundle": "assets-bundle/assets__comb__08.webp.b64"
+ },
+ {
+  "path": "assets/comb/09.webp",
+  "bundle": "assets-bundle/assets__comb__09.webp.b64"
+ },
+ {
+  "path": "assets/comb/10.webp",
+  "bundle": "assets-bundle/assets__comb__10.webp.b64"
+ },
+ {
+  "path": "assets/comb/11.webp",
+  "bundle": "assets-bundle/assets__comb__11.webp.b64"
+ },
+ {
+  "path": "assets/comb/12.webp",
+  "bundle": "assets-bundle/assets__comb__12.webp.b64"
+ },
+ {
+  "path": "assets/dryer/00.webp",
+  "bundle": "assets-bundle/assets__dryer__00.webp.b64"
+ },
+ {
+  "path": "assets/dryer/01.webp",
+  "bundle": "assets-bundle/assets__dryer__01.webp.b64"
+ },
+ {
+  "path": "assets/dryer/02.webp",
+  "bundle": "assets-bundle/assets__dryer__02.webp.b64"
+ },
+ {
+  "path": "assets/dryer/03.webp",
+  "bundle": "assets-bundle/assets__dryer__03.webp.b64"
+ },
+ {
+  "path": "assets/dryer/04.webp",
+  "bundle": "assets-bundle/assets__dryer__04.webp.b64"
+ },
+ {
+  "path": "assets/dryer/05.webp",
+  "bundle": "assets-bundle/assets__dryer__05.webp.b64"
+ },
+ {
+  "path": "assets/dryer/06.webp",
+  "bundle": "assets-bundle/assets__dryer__06.webp.b64"
+ },
+ {
+  "path": "assets/dryer/07.webp",
+  "bundle": "assets-bundle/assets__dryer__07.webp.b64"
+ },
+ {
+  "path": "assets/dryer/08.webp",
+  "bundle": "assets-bundle/assets__dryer__08.webp.b64"
+ },
+ {
+  "path": "assets/dryer/09.webp",
+  "bundle": "assets-bundle/assets__dryer__09.webp.b64"
+ },
+ {
+  "path": "assets/dryer/10.webp",
+  "bundle": "assets-bundle/assets__dryer__10.webp.b64"
+ },
+ {
+  "path": "assets/dryer/11.webp",
+  "bundle": "assets-bundle/assets__dryer__11.webp.b64"
+ },
+ {
+  "path": "assets/dryer/12.webp",
+  "bundle": "assets-bundle/assets__dryer__12.webp.b64"
+ },
+ {
+  "path": "assets/manifest.json",
+  "bundle": "assets-bundle/manifest-src.json"
+ },
+ {
+  "path": "assets/razor/00.webp",
+  "bundle": "assets-bundle/assets__razor__00.webp.b64"
+ },
+ {
+  "path": "assets/razor/01.webp",
+  "bundle": "assets-bundle/assets__razor__01.webp.b64"
+ },
+ {
+  "path": "assets/razor/02.webp",
+  "bundle": "assets-bundle/assets__razor__02.webp.b64"
+ },
+ {
+  "path": "assets/razor/03.webp",
+  "bundle": "assets-bundle/assets__razor__03.webp.b64"
+ },
+ {
+  "path": "assets/razor/04.webp",
+  "bundle": "assets-bundle/assets__razor__04.webp.b64"
+ },
+ {
+  "path": "assets/razor/05.webp",
+  "bundle": "assets-bundle/assets__razor__05.webp.b64"
+ },
+ {
+  "path": "assets/razor/06.webp",
+  "bundle": "assets-bundle/assets__razor__06.webp.b64"
+ },
+ {
+  "path": "assets/razor/07.webp",
+  "bundle": "assets-bundle/assets__razor__07.webp.b64"
+ },
+ {
+  "path": "assets/razor/08.webp",
+  "bundle": "assets-bundle/assets__razor__08.webp.b64"
+ },
+ {
+  "path": "assets/razor/09.webp",
+  "bundle": "assets-bundle/assets__razor__09.webp.b64"
+ },
+ {
+  "path": "assets/razor/10.webp",
+  "bundle": "assets-bundle/assets__razor__10.webp.b64"
+ },
+ {
+  "path": "assets/razor/11.webp",
+  "bundle": "assets-bundle/assets__razor__11.webp.b64"
+ },
+ {
+  "path": "assets/razor/12.webp",
+  "bundle": "assets-bundle/assets__razor__12.webp.b64"
+ },
+ {
+  "path": "assets/razor/13.webp",
+  "bundle": "assets-bundle/assets__razor__13.webp.b64"
+ },
+ {
+  "path": "assets/razor/14.webp",
+  "bundle": "assets-bundle/assets__razor__14.webp.b64"
+ },
+ {
+  "path": "assets/razor/15.webp",
+  "bundle": "assets-bundle/assets__razor__15.webp.b64"
+ },
+ {
+  "path": "assets/razor/16.webp",
+  "bundle": "assets-bundle/assets__razor__16.webp.b64"
+ },
+ {
+  "path": "assets/razor/17.webp",
+  "bundle": "assets-bundle/assets__razor__17.webp.b64"
+ },
+ {
+  "path": "assets/razor/18.webp",
+  "bundle": "assets-bundle/assets__razor__18.webp.b64"
+ },
+ {
+  "path": "assets/razor/19.webp",
+  "bundle": "assets-bundle/assets__razor__19.webp.b64"
+ },
+ {
+  "path": "assets/razor/20.webp",
+  "bundle": "assets-bundle/assets__razor__20.webp.b64"
+ },
+ {
+  "path": "assets/razor/21.webp",
+  "bundle": "assets-bundle/assets__razor__21.webp.b64"
+ },
+ {
+  "path": "assets/razor/22.webp",
+  "bundle": "assets-bundle/assets__razor__22.webp.b64"
+ },
+ {
+  "path": "assets/scissors/00.webp",
+  "bundle": "assets-bundle/assets__scissors__00.webp.b64"
+ },
+ {
+  "path": "assets/scissors/01.webp",
+  "bundle": "assets-bundle/assets__scissors__01.webp.b64"
+ },
+ {
+  "path": "assets/scissors/02.webp",
+  "bundle": "assets-bundle/assets__scissors__02.webp.b64"
+ },
+ {
+  "path": "assets/scissors/03.webp",
+  "bundle": "assets-bundle/assets__scissors__03.webp.b64"
+ },
+ {
+  "path": "assets/scissors/04.webp",
+  "bundle": "assets-bundle/assets__scissors__04.webp.b64"
+ },
+ {
+  "path": "assets/scissors/05.webp",
+  "bundle": "assets-bundle/assets__scissors__05.webp.b64"
+ },
+ {
+  "path": "assets/scissors/06.webp",
+  "bundle": "assets-bundle/assets__scissors__06.webp.b64"
+ },
+ {
+  "path": "assets/scissors/07.webp",
+  "bundle": "assets-bundle/assets__scissors__07.webp.b64"
+ },
+ {
+  "path": "assets/scissors/08.webp",
+  "bundle": "assets-bundle/assets__scissors__08.webp.b64"
+ },
+ {
+  "path": "assets/scissors/09.webp",
+  "bundle": "assets-bundle/assets__scissors__09.webp.b64"
+ },
+ {
+  "path": "assets/scissors/10.webp",
+  "bundle": "assets-bundle/assets__scissors__10.webp.b64"
+ },
+ {
+  "path": "assets/scissors/11.webp",
+  "bundle": "assets-bundle/assets__scissors__11.webp.b64"
+ },
+ {
+  "path": "assets/scissors/12.webp",
+  "bundle": "assets-bundle/assets__scissors__12.webp.b64"
+ },
+ {
+  "path": "assets/scissors/13.webp",
+  "bundle": "assets-bundle/assets__scissors__13.webp.b64"
+ },
+ {
+  "path": "assets/scissors/14.webp",
+  "bundle": "assets-bundle/assets__scissors__14.webp.b64"
+ },
+ {
+  "path": "assets/scissors/15.webp",
+  "bundle": "assets-bundle/assets__scissors__15.webp.b64"
+ },
+ {
+  "path": "assets/scissors/16.webp",
+  "bundle": "assets-bundle/assets__scissors__16.webp.b64"
+ },
+ {
+  "path": "assets/scissors/17.webp",
+  "bundle": "assets-bundle/assets__scissors__17.webp.b64"
+ },
+ {
+  "path": "assets/scissors/18.webp",
+  "bundle": "assets-bundle/assets__scissors__18.webp.b64"
+ },
+ {
+  "path": "assets/scissors/19.webp",
+  "bundle": "assets-bundle/assets__scissors__19.webp.b64"
+ },
+ {
+  "path": "assets/scissors/20.webp",
+  "bundle": "assets-bundle/assets__scissors__20.webp.b64"
+ },
+ {
+  "path": "assets/scissors/21.webp",
+  "bundle": "assets-bundle/assets__scissors__21.webp.b64"
+ },
+ {
+  "path": "assets/scissors/22.webp",
+  "bundle": "assets-bundle/assets__scissors__22.webp.b64"
+ },
+ {
+  "path": "assets/scissors/23.webp",
+  "bundle": "assets-bundle/assets__scissors__23.webp.b64"
+ }
+]

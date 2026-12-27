@@ -1,0 +1,1 @@
+{"name":"salon-demo","private":true,"scripts":{"build":"node scripts/build.mjs","pack":"node scripts/pack-assets.mjs"}}

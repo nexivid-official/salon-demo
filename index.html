@@ -1,0 +1,266 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>clean·cut — Concept Demo by Nexivid</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="Concept demo salon website by Nexivid. Book a chair in under a minute.">
+<style>
+:root{--paper:#EBEAE5;--ink:#060606;--grey:#8a8a86;--line:rgba(6,6,6,.14);--linew:rgba(235,234,229,.16)}
+*{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth}body{background:var(--paper);color:var(--ink);font-family:Inter,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;overflow-x:hidden}
+::selection{background:#060606;color:#EBEAE5}
+.demo-bar{position:fixed;top:14px;right:16px;z-index:60;font-size:10px;letter-spacing:.28em;font-weight:700;border:1px solid currentColor;border-radius:999px;padding:7px 13px;color:#EBEAE5;mix-blend-mode:difference}
+nav{position:fixed;top:0;left:0;right:0;z-index:50;display:flex;justify-content:space-between;align-items:center;padding:20px 4vw;color:#EBEAE5;mix-blend-mode:difference}
+.logo{font-weight:800;letter-spacing:.14em;font-size:15px}.logo span{font-weight:200}
+nav .links{display:flex;gap:34px;font-size:11px;letter-spacing:.3em}
+nav a{color:inherit;text-decoration:none}
+.btn{display:inline-block;background:var(--paper);color:var(--ink);border:none;border-radius:999px;padding:14px 28px;font-weight:700;font-size:14px;cursor:pointer;text-decoration:none;transition:transform .18s,box-shadow .18s;box-shadow:0 2px 0 rgba(0,0,0,.25)}
+.btn:hover{transform:translateY(-2px)}.btn:active{transform:translateY(1px) scale(.98);box-shadow:none}
+.btn.dark{background:var(--ink);color:var(--paper)}
+/* HERO scroll-scrub */
+.hero-wrap{height:340vh;position:relative;background:var(--ink)}
+.hero{position:sticky;top:0;height:100svh;overflow:hidden;background:radial-gradient(ellipse 60% 50% at 72% 18%,#262626 0%,#060606 60%)}
+#chairCanvas{position:absolute;right:2vw;top:50%;transform:translateY(-52%);height:min(88svh,900px);aspect-ratio:760/950;max-width:62vw}
+.hero-copy{position:absolute;left:5vw;bottom:9svh;color:var(--paper);z-index:2}
+.eyebrow{font-size:11px;letter-spacing:.34em;color:var(--grey);margin-bottom:18px}
+h1{font-size:clamp(64px,11vw,168px);line-height:.92;letter-spacing:-.02em}
+h1 .thin{font-weight:100;display:block}h1 .bold{font-weight:900;display:block;margin-left:.55em}
+.hero-sub{margin-top:26px;font-size:17px;color:#c9c8c2}.hero-sub b{color:#fff}
+.hero-cta{position:absolute;right:5vw;bottom:9svh;z-index:2}
+.scroll-hint{position:absolute;left:5vw;top:110px;color:var(--grey);font-size:11px;letter-spacing:.3em;writing-mode:vertical-rl}
+.progress{position:absolute;left:0;bottom:0;height:3px;background:var(--paper);width:0;z-index:3}
+section{padding:110px 5vw}
+.sec-head{display:flex;justify-content:space-between;align-items:end;margin-bottom:52px;gap:20px;flex-wrap:wrap}
+h2{font-size:clamp(40px,6vw,84px);line-height:.98;letter-spacing:-.02em}
+h2 .thin{font-weight:100}h2 .bold{font-weight:900}
+.kicker{font-size:11px;letter-spacing:.34em;color:var(--grey);margin-bottom:16px}
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
+.reveal.in{opacity:1;transform:none}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{border-radius:26px;padding:26px;transition:transform .35s,box-shadow .35s}
+.card:hover{transform:translateY(-6px)}
+.card.light{background:#f4f3ee;box-shadow:0 18px 40px rgba(6,6,6,.08)}
+.card.dark{background:var(--ink);color:var(--paper);box-shadow:0 18px 40px rgba(6,6,6,.25)}
+.tool-stage{background:#060606;border-radius:18px;height:300px;display:grid;place-items:center;overflow:hidden;margin-bottom:24px}
+.tool-stage img{height:92%;width:auto;max-width:92%;object-fit:contain}
+.card h3{font-size:28px}.card h3 .thin{font-weight:100}.card h3 .bold{font-weight:900}
+.card p{color:var(--grey);margin-top:10px;line-height:1.55;font-size:15px}
+.card .price-row{display:flex;justify-content:space-between;margin-top:20px;font-weight:800}
+.dark-sec{background:var(--ink);color:var(--paper);border-radius:36px;margin:0 2vw}
+.barber-photo{height:340px;border-radius:18px;background:linear-gradient(160deg,#2b2b2b,#101010);display:flex;align-items:end;padding:18px;color:#9a9a94;font-size:10px;letter-spacing:.3em;margin-bottom:22px;border:1px solid var(--linew)}
+.split{display:grid;grid-template-columns:1.05fr .95fr;gap:22px}
+.panel{border-radius:26px;padding:44px}
+.panel.light{background:#f4f3ee}.panel.dark{background:var(--ink);color:var(--paper)}
+.price-line{display:flex;align-items:baseline;gap:14px;padding:17px 0;border-bottom:1px solid var(--line)}
+.price-line .no{color:var(--grey);font-size:12px}.price-line .nm{font-weight:600;font-size:18px}
+.price-line .dots{flex:1;border-bottom:1px dotted #b9b8b1;transform:translateY(-4px)}
+.price-line .tm{color:var(--grey);font-size:13px}.price-line .pr{font-weight:900;font-size:18px}
+.stars{letter-spacing:.4em;margin-bottom:22px}
+.review{font-size:clamp(21px,2.4vw,30px);line-height:1.4;font-weight:300}
+.demo-note{font-size:10px;letter-spacing:.28em;color:var(--grey);margin-top:26px}
+.gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.gal{border-radius:20px;overflow:hidden;background:#060606;aspect-ratio:4/5;position:relative}
+.gal img{width:100%;height:100%;object-fit:contain;transition:transform .6s}
+.gal:hover img{transform:scale(1.05)}
+.gal span{position:absolute;left:16px;bottom:14px;color:#c9c8c2;font-size:10px;letter-spacing:.3em}
+/* BOOKING */
+.booking{background:var(--ink);color:var(--paper);border-radius:36px;margin:0 2vw 2vw;padding:70px 5vw}
+.book-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;margin-top:48px}
+.step-label{font-size:11px;letter-spacing:.3em;color:var(--grey);margin:30px 0 14px}
+.step-label:first-child{margin-top:0}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chip{background:transparent;color:var(--paper);border:1px solid #3a3a3a;border-radius:999px;padding:12px 20px;font-size:14px;cursor:pointer;transition:all .18s;font-family:inherit}
+.chip:hover{border-color:#EBEAE5;transform:translateY(-1px)}
+.chip:active{transform:scale(.96)}
+.chip.sel{background:var(--paper);color:var(--ink);font-weight:800;border-color:var(--paper)}
+.chip.booked{opacity:.32;text-decoration:line-through;pointer-events:none}
+.summary{border:1px solid var(--linew);border-radius:22px;padding:30px;height:fit-content;position:sticky;top:100px}
+.sum-line{display:flex;justify-content:space-between;padding:13px 0;border-bottom:1px solid var(--linew);font-size:15px}
+.sum-line span{color:var(--grey)}.sum-line b{font-weight:800}
+.summary .btn{width:100%;margin-top:24px;text-align:center;font-size:15px;padding:17px}
+.sum-note{color:var(--grey);font-size:12.5px;line-height:1.6;margin-top:16px}
+.toast{position:fixed;left:50%;bottom:28px;transform:translate(-50%,90px);background:var(--paper);color:var(--ink);padding:16px 26px;border-radius:999px;font-weight:700;z-index:80;transition:transform .45s cubic-bezier(.2,.9,.3,1.2);box-shadow:0 20px 50px rgba(0,0,0,.4);max-width:92vw;text-align:center}
+.toast.show{transform:translate(-50%,0)}
+footer{background:var(--ink);color:var(--paper);padding:90px 5vw 46px;margin-top:2vw}
+.foot-big{font-size:clamp(56px,10vw,150px);line-height:.95;border-bottom:1px solid var(--linew);padding-bottom:44px}
+.foot-cols{display:grid;grid-template-columns:repeat(4,1fr);gap:26px;padding-top:40px;font-size:14px;color:#c9c8c2;line-height:1.8}
+.foot-cols b{color:#fff;font-size:11px;letter-spacing:.3em;display:block;margin-bottom:8px}
+@media(max-width:860px){
+ nav .links{display:none}.demo-bar{top:auto;bottom:14px;right:14px}
+ #chairCanvas{right:50%;transform:translate(50%,-58%);height:62svh;max-width:96vw}
+ .hero-copy{left:6vw;bottom:15svh}.hero-cta{right:6vw;left:6vw;bottom:5svh}.hero-cta .btn{width:100%;text-align:center;padding:17px}
+ .scroll-hint{display:none}section{padding:76px 5vw}
+ .grid3,.split,.book-grid{grid-template-columns:1fr}
+ .gallery{grid-template-columns:1fr 1fr}.panel{padding:30px 24px}
+ .booking{padding:52px 6vw}.summary{position:static}
+ .foot-cols{grid-template-columns:1fr 1fr}.tool-stage{height:260px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto}.reveal{opacity:1;transform:none}}
+</style></head>
+<body>
+<div class="demo-bar">CONCEPT DEMO BY NEXIVID</div>
+<nav><div class="logo">clean<span>·cut</span></div>
+<div class="links"><a href="#services">SERVICES</a><a href="#barbers">BARBERS</a><a href="#prices">PRICES</a><a href="#reviews">REVIEWS</a></div>
+<a class="btn" href="#book" style="padding:11px 24px">BOOK</a></nav>
+
+<div class="hero-wrap" id="heroWrap"><div class="hero">
+<canvas id="chairCanvas" width="760" height="950" aria-label="Barber chair rotating as you scroll"></canvas>
+<div class="scroll-hint">SCROLL — THE CHAIR TURNS</div>
+<div class="hero-copy"><div class="eyebrow">PREMIUM GROOMING · HISAR</div>
+<h1><span class="thin">clean</span><span class="bold">cut.</span></h1>
+<p class="hero-sub">Bookings happen <b>while you work.</b></p></div>
+<div class="hero-cta"><a class="btn" href="#book">Book your chair →</a></div>
+<div class="progress" id="heroProgress"></div>
+</div></div>
+
+<section id="services">
+<div class="sec-head reveal"><div><div class="kicker">SERVICES</div><h2><span class="thin">Pick your</span> <span class="bold">weapon.</span></h2></div>
+<p style="color:var(--grey);max-width:340px;line-height:1.6">Every tool on this page is a real 3D-style sequence — scroll and they turn.</p></div>
+<div class="grid3">
+<article class="card light reveal"><div class="tool-stage"><img data-tool="scissors" data-count="24" alt="Chrome barber scissors rotating"></div>
+<h3><span class="thin">Skin</span> <span class="bold">fade</span></h3><p>Zero to skin, blended clean. The cut everyone asks for by name.</p>
+<div class="price-row"><span>40 min</span><span>₹349*</span></div></article>
+<article class="card dark reveal"><div class="tool-stage"><img data-tool="clipper" data-count="24" alt="Electric hair clipper rotating"></div>
+<h3><span class="thin">Classic</span> <span class="bold">cut</span></h3><p>Scissor work, shaped to your head. Grows out well for weeks.</p>
+<div class="price-row"><span>30 min</span><span>₹249*</span></div></article>
+<article class="card light reveal"><div class="tool-stage"><img data-tool="razor" data-count="23" alt="Straight razor rotating"></div>
+<h3><span class="thin">Beard</span> <span class="bold">sculpt</span></h3><p>Hot towel, straight razor edges, oils to finish.</p>
+<div class="price-row"><span>20 min</span><span>₹199*</span></div></article>
+</div></section>
+
+<section class="dark-sec" id="barbers">
+<div class="sec-head reveal"><div><div class="kicker">BARBERS</div><h2><span class="thin">Real hands.</span><br><span class="bold">No stock faces.</span></h2></div></div>
+<div class="grid3">
+<article class="reveal"><div class="barber-photo">BARBER PHOTO — REAL SHOP PHOTO GOES HERE</div><h3 style="font-size:26px">Arjun · <b>fades</b></h3><p style="color:var(--grey);margin-top:8px">Demo name. Book him direct once real details are added.</p></article>
+<article class="reveal"><div class="barber-photo">BARBER PHOTO — REAL SHOP PHOTO GOES HERE</div><h3 style="font-size:26px">Rohit · <b>classic</b></h3><p style="color:var(--grey);margin-top:8px">Demo name. Scissor cuts and beard work.</p></article>
+<article class="reveal"><div class="barber-photo">ANY CHAIR — FIRST FREE CHAIR</div><h3 style="font-size:26px">Any <b>chair</b></h3><p style="color:var(--grey);margin-top:8px">First free chair, shortest wait. Same price.</p></article>
+</div></section>
+
+<section id="prices"><div class="split">
+<div class="panel light reveal"><div class="kicker">PRICES</div>
+<h2 style="font-size:clamp(36px,4.5vw,60px)"><span class="thin">Clear prices.</span><br><span class="bold">No surprises.</span></h2>
+<div style="margin-top:30px">
+<div class="price-line"><span class="no">#0</span><span class="nm">Skin fade</span><span class="dots"></span><span class="tm">40 min</span><span class="pr">₹349</span></div>
+<div class="price-line"><span class="no">#1</span><span class="nm">Classic cut</span><span class="dots"></span><span class="tm">30 min</span><span class="pr">₹249</span></div>
+<div class="price-line"><span class="no">#2</span><span class="nm">Beard sculpt</span><span class="dots"></span><span class="tm">20 min</span><span class="pr">₹199</span></div>
+<div class="price-line"><span class="no">#3</span><span class="nm">Line-up</span><span class="dots"></span><span class="tm">15 min</span><span class="pr">₹149</span></div>
+<div class="price-line"><span class="no">#4</span><span class="nm">Cut + beard</span><span class="dots"></span><span class="tm">55 min</span><span class="pr">₹449</span></div>
+</div><p class="demo-note">* DEMO PRICES — REAL RATES GO HERE BEFORE LAUNCH</p></div>
+<div class="panel dark reveal" id="reviews"><div class="kicker">REVIEWS</div>
+<div class="stars">★★★★★</div>
+<p class="review">“Booked at lunch, chair was ready when I reached. Fade is the cleanest I have had in Hisar.”</p>
+<p class="demo-note">— DEMO REVIEW, REPLACE WITH REAL</p>
+<div class="sum-line" style="margin-top:34px"><span>Google rating</span><b>shown only when real</b></div>
+<div class="tool-stage" style="height:210px;margin-top:26px"><img data-tool="dryer" data-count="13" alt="Matte black hair dryer rotating"></div>
+</div></div></section>
+
+<section style="padding-top:20px">
+<div class="sec-head reveal"><div><div class="kicker">GALLERY</div><h2><span class="thin">The</span> <span class="bold">tools.</span></h2></div>
+<p style="color:var(--grey);max-width:340px;line-height:1.6">Real cut photos from the shop will replace these frames.</p></div>
+<div class="gallery reveal">
+<div class="gal"><img src="assets/chair/00.webp" alt="Barber chair"><span>THE CHAIR</span></div>
+<div class="gal"><img data-tool="comb" data-count="13" alt="Comb and brush rotating"><span>COMB + BRUSH</span></div>
+<div class="gal"><img src="assets/scissors/00.webp" alt="Barber scissors"><span>SCISSORS</span></div>
+<div class="gal"><img src="assets/razor/00.webp" alt="Straight razor"><span>RAZOR</span></div>
+</div></section>
+
+<section class="booking" id="book">
+<div class="kicker">BOOKING</div>
+<h2><span class="thin">Book anytime.</span> <span class="bold">Chair held.</span></h2>
+<div class="book-grid"><div>
+<div class="step-label">1 · SERVICE</div><div class="chips" id="svcChips"></div>
+<div class="step-label">2 · BARBER</div><div class="chips" id="barberChips"></div>
+<div class="step-label">3 · DATE</div><div class="chips" id="dateChips"></div>
+<div class="step-label">4 · TIME</div><div class="chips" id="timeChips"></div>
+</div>
+<aside class="summary">
+<div class="sum-line"><span>Service</span><b id="sumSvc">Skin fade</b></div>
+<div class="sum-line"><span>Barber</span><b id="sumBarber">Any chair</b></div>
+<div class="sum-line"><span>When</span><b id="sumWhen">Today · 12:20 PM</b></div>
+<div class="sum-line"><span>Total</span><b id="sumTotal">₹349</b></div>
+<div class="sum-line"><span>Advance to hold chair</span><b>₹100</b></div>
+<button class="btn" id="payBtn">Pay ₹100 advance →</button>
+<p class="sum-note">Balance at the shop. Free reschedule up to 2 hours before. Confirmation and reminder on WhatsApp. Demo only — no real payment is taken.</p>
+</aside></div></section>
+
+<footer>
+<div class="foot-big"><span style="font-weight:100">clean</span> <b>cut.</b></div>
+<div class="foot-cols">
+<div><b>VISIT</b>Shop address here<br>Hisar, Haryana</div>
+<div><b>HOURS</b>Mon–Sun<br>10 AM – 9 PM</div>
+<div><b>BOOK</b>WhatsApp booking<br>Walk-ins welcome</div>
+<div><b>DEMO</b>Concept demo<br>by Nexivid</div>
+</div></footer>
+<div class="toast" id="toast"></div>
+
+<script>
+const pad=n=>String(n).padStart(2,'0');
+const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
+/* HERO chair scroll-scrub with crossfade = butter */
+const CHAIR=37, frames=[];
+for(let i=0;i<CHAIR;i++){const im=new Image();im.src=`assets/chair/${pad(i)}.webp`;frames.push(im)}
+const cv=document.getElementById('chairCanvas'),ctx=cv.getContext('2d');
+let cur=0,target=0;
+function draw(f){
+ const i=Math.floor(f)%CHAIR,j=(i+1)%CHAIR,a=f-Math.floor(f);
+ ctx.clearRect(0,0,cv.width,cv.height);
+ if(frames[i].complete)ctx.drawImage(frames[i],0,0,cv.width,cv.height);
+ if(a>0.02&&frames[j].complete){ctx.globalAlpha=a;ctx.drawImage(frames[j],0,0,cv.width,cv.height);ctx.globalAlpha=1}
+}
+frames[0].onload=()=>draw(0);
+const wrap=document.getElementById('heroWrap'),prog=document.getElementById('heroProgress');
+function heroTarget(){
+ const r=wrap.getBoundingClientRect(),total=wrap.offsetHeight-innerHeight;
+ const p=Math.min(1,Math.max(0,-r.top/total));
+ prog.style.width=(p*100)+'%';
+ target=p*(CHAIR-1);
+}
+addEventListener('scroll',heroTarget,{passive:true});heroTarget();
+(function loop(){
+ cur+=(target-cur)*0.09; if(Math.abs(target-cur)<0.001)cur=target;
+ draw(cur); requestAnimationFrame(loop);
+})();
+/* Tools auto-rotate ping-pong when visible */
+document.querySelectorAll('img[data-tool]').forEach(img=>{
+ const tool=img.dataset.tool,count=+img.dataset.count;let idx=0,dir=1,visible=false,last=0;
+ img.src=`assets/${tool}/00.webp`;
+ for(let i=1;i<count;i++){const p=new Image();p.src=`assets/${tool}/${pad(i)}.webp`}
+ new IntersectionObserver(e=>visible=e[0].isIntersecting,{threshold:.25}).observe(img);
+ (function tick(t){
+  if(visible&&!reduced&&t-last>90){last=t;idx+=dir;if(idx>=count-1||idx<=0)dir*=-1;img.src=`assets/${tool}/${pad(idx)}.webp`}
+  requestAnimationFrame(tick);
+ })(0);
+});
+/* Reveal */
+const io=new IntersectionObserver(es=>es.forEach((e,i)=>{if(e.isIntersecting){e.target.style.transitionDelay=(i%3)*80+'ms';e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+/* Booking */
+const services=[['Skin fade',349],['Classic cut',249],['Beard sculpt',199],['Cut + beard',449]];
+const barbers=['Any chair','Arjun','Rohit'];
+const dates=['Today','Tomorrow','Sun 28','Mon 29','Tue 30'];
+const times=['11:00','11:40','12:20','1:00','1:40','2:20','3:00','3:40'];
+const booked=new Set(['11:00','2:20']);
+let sel={svc:0,barber:0,date:0,time:'12:20'};
+function chips(id,items,getLabel,isSel,onPick,extra){
+ const box=document.getElementById(id);box.innerHTML='';
+ items.forEach((it,i)=>{const b=document.createElement('button');b.className='chip'+(isSel(it,i)?' sel':'')+(extra&&extra(it)?' booked':'');
+  b.textContent=getLabel(it);b.onclick=()=>{onPick(it,i);render()};box.appendChild(b)});
+}
+function render(){
+ chips('svcChips',services,s=>`${s[0]} ₹${s[1]}`,(_,i)=>i===sel.svc,(_,i)=>sel.svc=i);
+ chips('barberChips',barbers,b=>b,(_,i)=>i===sel.barber,(_,i)=>sel.barber=i);
+ chips('dateChips',dates,d=>d,(_,i)=>i===sel.date,(_,i)=>sel.date=i);
+ chips('timeChips',times,t=>t,t=>t===sel.time,t=>sel.time=t,t=>booked.has(t));
+ document.getElementById('sumSvc').textContent=services[sel.svc][0];
+ document.getElementById('sumBarber').textContent=barbers[sel.barber];
+ const pm=['12:20','1:00','1:40','2:20','3:00','3:40'].includes(sel.time);
+ document.getElementById('sumWhen').textContent=`${dates[sel.date]} · ${sel.time} ${pm?'PM':'AM'}`;
+ document.getElementById('sumTotal').textContent='₹'+services[sel.svc][1];
+}
+render();
+document.getElementById('payBtn').onclick=()=>{
+ const t=document.getElementById('toast');
+ t.textContent=`Demo booking: ${services[sel.svc][0]} · ${dates[sel.date]} ${sel.time} — real site par yahan ₹100 advance + WhatsApp confirmation hoga.`;
+ t.classList.add('show');setTimeout(()=>t.classList.remove('show'),4200);
+};
+</script></body></html>
